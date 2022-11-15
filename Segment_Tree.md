@@ -48,6 +48,8 @@ Time Complexity: $O(n)$
 
 ## Methods
 
+### Refresh
+
 ```cpp
 void refresh(int i)
 ```
@@ -58,6 +60,8 @@ Time Complexity: $O(1)$
 
 _Note: Please do not call this function directly as possible._
 
+### Update
+
 ```cpp
 void set(int p, T x)
 ```
@@ -66,6 +70,8 @@ void set(int p, T x)
 - `T x`: The value to be set.
 
 Time Complexity: $O(\log n)$
+
+---
 
 ```cpp
 void update(int p, T x)
@@ -76,6 +82,8 @@ void update(int p, T x)
 
 Time Complexity: $O(\log n)$
 
+### Query
+
 ```cpp
 T query(int p) const
 ```
@@ -83,6 +91,8 @@ T query(int p) const
 - `int p`: The index of the element to be queried.
 
 Time Complexity: $O(1)$
+
+---
 
 ```cpp
 T query(int l, int r) const
@@ -93,6 +103,10 @@ T query(int l, int r) const
 
 Time Complexity: $O(\log n)$
 
+Returns the result of the monoid operation applied to the range $[l, r)$. **Note that the right index is exclusive.**
+
+---
+
 ```cpp
 T query_all() const
 ```
@@ -100,6 +114,8 @@ T query_all() const
 Time Complexity: $O(1)$
 
 Returns the value of the root node.
+
+### Binary Search
 
 ```cpp
 int max_pref(int l, auto pred) const
