@@ -25,6 +25,8 @@ segment_tree(int n, F TT, T T_id)
 
 Time Complexity: $O(n)$
 
+---
+
 ```cpp
 segment_tree(int n, T init, F TT, T T_id)
 ```
@@ -35,6 +37,8 @@ segment_tree(int n, T init, F TT, T T_id)
 - `T T_id`: The identity element of the monoid operation.
 
 Time Complexity: $O(n)$
+
+---
 
 ```cpp
 segment_tree(const vector<T> &v, F TT, T T_id)
